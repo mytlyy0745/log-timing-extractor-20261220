@@ -4,4 +4,4 @@
 
 # Log Timing Extractor
 
-`python3 main.py` sums `took=<n>ms` in `/input` to `/output/<id>.out`. MIT, see `LICENSE`.
+`main.py` sums `took=<n>ms` from `/input/<id>.in` to `/output/<id>.out` (MIT).
